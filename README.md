@@ -1,4 +1,10 @@
-<h1 align="center">Hi, I'm Soham Kurkute</h1>
+<h1 align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=26&pause=1500&color=4FC3F7&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B%2C+I'm+Soham+Kurkute;Mechatronics+M.Sc.+Student+%40+RWU;Ex-Design+Engineer+%40+Tata+Technologies" alt="Hi, I'm Soham Kurkute" />
+  </a>
+</h1>
+
+<p align="center"><b>Hi 👋, I'm Soham Kurkute</b></p>
 
 <h3 align="center">🤖 M.Sc. Mechatronics @ RWU | Robotics · Computer Vision · Automotive Engineering</h3>
 
