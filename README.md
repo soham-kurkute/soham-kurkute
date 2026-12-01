@@ -1,6 +1,8 @@
 <h1 align="center">Hi, I'm Soham Kurkute</h1>
 
-<h3 align="center">🤖 M.Sc. Mechatronics @ RWU | Ex-Design Engineer, Tata Technologies (JLR) | Computer Vision · Robotics · CAD</h3>
+<h3 align="center">🤖 M.Sc. Mechatronics @ RWU | Robotics · Computer Vision · Automotive Engineering</h3>
+
+<p align="center"><b>Ex-Design Engineer, Tata Technologies</b> · 1.5 years on Jaguar Land Rover EV programmes</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/soham-kurkute">
@@ -62,32 +64,6 @@ manufacture, assembly and service (**DFM / DFA / DFS**) in CATIA V6, with cleara
 
 ---
 
-## 🛠️ Tech Stack
-
-### Languages
-![Python](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![MATLAB](https://img.shields.io/badge/-MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white)
-![Simulink](https://img.shields.io/badge/-Simulink-FF6F00?style=for-the-badge&logoColor=white)
-![C](https://img.shields.io/badge/-C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-
-### Vision & Robotics
-![OpenCV](https://img.shields.io/badge/-OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![YOLOv8](https://img.shields.io/badge/-YOLOv8-00FFFF?style=for-the-badge&logoColor=black)
-![NumPy](https://img.shields.io/badge/-NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/-Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Arduino](https://img.shields.io/badge/-Arduino-00878F?style=for-the-badge&logo=arduino&logoColor=white)
-
-### CAD, CAE & PLM
-![CATIA](https://img.shields.io/badge/-CATIA_V5%2FV6-005386?style=for-the-badge&logo=dassaultsystemes&logoColor=white)
-![3DEXPERIENCE](https://img.shields.io/badge/-3DEXPERIENCE-005386?style=for-the-badge&logo=dassaultsystemes&logoColor=white)
-![SolidWorks](https://img.shields.io/badge/-SolidWorks-E2231A?style=for-the-badge&logo=dassaultsystemes&logoColor=white)
-![ANSYS](https://img.shields.io/badge/-ANSYS_Fluent-FFB71B?style=for-the-badge&logo=ansys&logoColor=black)
-![Teamcenter](https://img.shields.io/badge/-Teamcenter-009999?style=for-the-badge&logo=siemens&logoColor=white)
-
-**Methods:** DFM / DFA / DFS · GD&T (ISO/DIN) · tolerance analysis · DMU packaging · competitor benchmarking (A2MAC1)
-
----
-
 ## 🏗️ Featured Projects
 
 ### 🚗 [Car Detection & Monocular Distance Estimation (KITTI)](https://github.com/soham-kurkute/kitti-yolo-distance)
@@ -111,6 +87,32 @@ manufacture, assembly and service (**DFM / DFA / DFS**) in CATIA V6, with cleara
 - **3-axis, 4-servo robotic arm** to replace manual grounding in a high-voltage lab (published, IJSREM 2022)
 - **Ultrasonic radar** (180° servo sweep, LCD readout, 5–40 cm alert) and an **obstacle-alert walking stick**
 - **Tech:** `Arduino` `SolidWorks` `HC-SR04` `Servos` `Processing`
+
+---
+
+## 🛠️ Tech Stack
+
+### Languages
+![Python](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![MATLAB](https://img.shields.io/badge/-MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white)
+![Simulink](https://img.shields.io/badge/-Simulink-FF6F00?style=for-the-badge&logoColor=white)
+![C](https://img.shields.io/badge/-C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+
+### Vision & Robotics
+![OpenCV](https://img.shields.io/badge/-OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![YOLOv8](https://img.shields.io/badge/-YOLOv8-00FFFF?style=for-the-badge&logoColor=black)
+![NumPy](https://img.shields.io/badge/-NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/-Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Arduino](https://img.shields.io/badge/-Arduino-00878F?style=for-the-badge&logo=arduino&logoColor=white)
+
+### CAD, CAE & PLM
+![CATIA](https://img.shields.io/badge/-CATIA_V5%2FV6-005386?style=for-the-badge&logo=dassaultsystemes&logoColor=white)
+![3DEXPERIENCE](https://img.shields.io/badge/-3DEXPERIENCE-005386?style=for-the-badge&logo=dassaultsystemes&logoColor=white)
+![SolidWorks](https://img.shields.io/badge/-SolidWorks-E2231A?style=for-the-badge&logo=dassaultsystemes&logoColor=white)
+![ANSYS](https://img.shields.io/badge/-ANSYS_Fluent-FFB71B?style=for-the-badge&logo=ansys&logoColor=black)
+![Teamcenter](https://img.shields.io/badge/-Teamcenter-009999?style=for-the-badge&logo=siemens&logoColor=white)
+
+**Methods:** DFM / DFA / DFS · GD&T (ISO/DIN) · tolerance analysis · DMU packaging · competitor benchmarking (A2MAC1)
 
 ---
 
