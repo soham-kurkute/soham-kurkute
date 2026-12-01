@@ -33,6 +33,7 @@
 - 🔧 What I bring: the **mechanical and hardware side** next to the software
 - 🌱 **Currently improving:** German (B1 → B2)
 - 📍 Based in **Weingarten, Germany**
+- 📫 Reach me at **[sohamkurkute2012@gmail.com](mailto:sohamkurkute2012@gmail.com)**
 
 ---
 
