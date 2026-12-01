@@ -4,8 +4,6 @@
   </a>
 </h1>
 
-<p align="center"><b>Hi 👋, I'm Soham Kurkute</b></p>
-
 <h3 align="center">🤖 M.Sc. Mechatronics @ RWU | Robotics · Computer Vision · Automotive Engineering</h3>
 
 <p align="center"><b>Ex-Design Engineer, Tata Technologies</b> · 1.5 years on Jaguar Land Rover EV programmes</p>
