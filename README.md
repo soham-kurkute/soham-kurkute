@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Soham Kurkute</h1>
 
-<h3 align="center">🤖 M.Sc. Mechatronics Student @ RWU | Computer Vision · Robotics · Mechanical Design</h3>
+<h3 align="center">🤖 M.Sc. Mechatronics @ RWU | Ex-Design Engineer, Tata Technologies (JLR) | Computer Vision · Robotics · CAD</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/soham-kurkute">
@@ -20,11 +20,45 @@
 ## 🚀 About Me
 
 - 🎓 **M.Sc. Mechatronics** student at **Hochschule Ravensburg-Weingarten (RWU)**, Germany
-- 🏭 **1.5 years as Design Engineer** at **Tata Technologies**, designing EV powertrain cooling parts for **Jaguar Land Rover** (Range Rover Sport, Defender)
+- 🏭 **1.5 years of industry experience** as **Design Engineer at Tata Technologies**, designing production EV powertrain cooling parts for **Jaguar Land Rover** (Range Rover Sport, Defender)
 - 👁️ Building **computer vision** projects on **KITTI** (YOLOv8, monocular distance) and **ArUco** marker AR (homography)
 - 🦾 Robotics: **voice control of a KUKA KR4 R600** and Arduino builds (robotic arm, ultrasonic radar)
 - 🔧 What I bring: the **mechanical and hardware side** next to the software
 - 📍 Based in **Weingarten, Germany**
+
+---
+
+## 💼 Experience
+
+| Role | Company | Duration | Location |
+|------|---------|----------|----------|
+| 🚗 Design Engineer | Tata Technologies, for Jaguar Land Rover | Feb 2024 – Sep 2025 (1.5 years) | Pune, India |
+
+Velocity Internship (Feb – Jun 2024), then Design Engineer (Aug 2024 – Sep 2025), working with JLR's UK
+**Powertrain Cooling and Fuels** team on EV cooling for **Range Rover Sport** and **Defender**.
+
+- 🔧 **Serviceability bracket:** cut heat exchanger service time from **8 h to 3.48 h (OHX) and 2.88 h (LTR)**, a **56–64 %** reduction (details below)
+- 📐 **Production design** of coolant hoses, air ducts, fan shrouds and brackets in **CATIA V6 / 3DEXPERIENCE**, from concept to release
+- 🧩 **DMU clearance checks** against harness and chassis parts to resolve clashes; fixed a coolant leak with **O-ring sealing calculations**
+- 📏 **GD&T (ISO/DIN)**, tolerance analysis, 2D drawing release, BOM, release and change management in **Siemens Teamcenter**
+- 🔋 **Benchmarked 20+ European and Chinese EV battery packs** in **A2MAC1** (chemistry, cell layout, charging rate, cell-to-pack vs cell-to-module); presented to the project director and later used for battery pack improvement
+
+<details>
+<summary><b>Case study: heat exchanger serviceability bracket</b></summary>
+
+<br>
+
+**Problem.** Replacing a front-end heat exchanger meant a full front-end teardown: about **8 h** of service time.
+
+**What I did.** Designed an **injection-moulded support bracket** with holding features for the fan
+shroud, so the heat exchangers can come out without taking the whole front end apart. Designed for
+manufacture, assembly and service (**DFM / DFA / DFS**) in CATIA V6, with clearance checks in DMU.
+
+**Result.** Service time **3.48 h for the OHX** and **2.88 h for the LTR**, a **56–64 %** reduction from 8 h.
+
+*Drawings and the project report belong to Tata Technologies / JLR and are not published.*
+
+</details>
 
 ---
 
@@ -51,17 +85,6 @@
 ![Teamcenter](https://img.shields.io/badge/-Teamcenter-009999?style=for-the-badge&logo=siemens&logoColor=white)
 
 **Methods:** DFM / DFA / DFS · GD&T (ISO/DIN) · tolerance analysis · DMU packaging · competitor benchmarking (A2MAC1)
-
----
-
-## 💼 Experience
-
-| Role | Company | Duration | Location |
-|------|---------|----------|----------|
-| 🚗 Design Engineer | Tata Technologies (Jaguar Land Rover programmes) | Feb 2024 – Sep 2025 | Pune, India |
-
-Cut heat exchanger service time from **8 h to 3.48 h (OHX) and 2.88 h (LTR)** with a new support bracket ·
-designed hoses, air ducts and fan shrouds in CATIA V6 · benchmarked **20+ EV battery packs** in A2MAC1.
 
 ---
 
