@@ -9,6 +9,7 @@
 <p align="center"><b>Ex-Design Engineer, Tata Technologies</b> · 1.5 years on Jaguar Land Rover EV programmes</p>
 
 <p align="center">
+  <img src="https://komarev.com/ghpvc/?username=soham-kurkute&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
   <a href="https://www.linkedin.com/in/soham-kurkute">
     <img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=flat&logo=Linkedin&logoColor=white" />
   </a>
@@ -30,6 +31,7 @@
 - 👁️ Building **computer vision** projects on **KITTI** (YOLOv8, monocular distance) and **ArUco** marker AR (homography)
 - 🦾 Robotics: **voice control of a KUKA KR4 R600** and Arduino builds (robotic arm, ultrasonic radar)
 - 🔧 What I bring: the **mechanical and hardware side** next to the software
+- 🌱 **Currently improving:** German (B1 → B2)
 - 📍 Based in **Weingarten, Germany**
 
 ---
@@ -120,6 +122,14 @@ manufacture, assembly and service (**DFM / DFA / DFS**) in CATIA V6, with cleara
 
 ---
 
+## 📊 Top Languages
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=soham-kurkute&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
+</p>
+
+---
+
 ## 🎓 Education
 
 | Degree | Institution | Duration |
@@ -150,3 +160,7 @@ manufacture, assembly and service (**DFM / DFA / DFS**) in CATIA V6, with cleara
     <img src="https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
+
+---
+
+<p align="center"><i>💡 "From production CAD to perception: building machines that see and move."</i></p>
