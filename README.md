@@ -126,7 +126,7 @@ manufacture, assembly and service (**DFM / DFA / DFS**) in CATIA V6, with cleara
 ## 📊 Top Languages
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=soham-kurkute&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
+  <img src="assets/top-languages.svg" alt="Top Languages: Python 96.9%, C++ 3.1%" />
 </p>
 
 ---
