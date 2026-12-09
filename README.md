@@ -66,6 +66,12 @@ manufacture, assembly and service (DFM / DFA / DFS) in CATIA V6, with clearance 
 
 ## Featured Projects
 
+### [Camera-LiDAR Fusion for 3D Car Detection (KITTI)](https://github.com/soham-kurkute/lidar-camera-fusion)
+- Velodyne point clouds projected into the camera image; YOLOv8 instance masks cut one 3D point cloud per car
+- Bleed-out removal (mask erosion + 3D clustering): correct points 74 % → 92 %, precision 0.69 → 0.87, recall 0.90
+- Car distance from lidar: median error 0.16 m, 96 % within 10 %; confirmed on 300 further KITTI scenes
+- *Python, YOLOv8-seg, NumPy, SciPy, KITTI*
+
 ### [Car Detection and Monocular Distance Estimation (KITTI)](https://github.com/soham-kurkute/kitti-yolo-distance)
 - YOLOv8 car detection evaluated against KITTI ground truth with IoU, precision, recall and AP
 - AP 0.93 at IoU 0.5 on 300 KITTI images (moderate); recall 0.84 on the 20-scene course set
