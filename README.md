@@ -107,8 +107,8 @@ manufacture, assembly and service (DFM / DFA / DFS) in CATIA V6, with clearance 
 
 | Area | Tools and methods |
 |---|---|
-| Programming | Python, MATLAB/Simulink, C |
-| Vision and perception | OpenCV, YOLOv8, NumPy, Pandas, camera geometry (intrinsics, homography, ground-plane projection), ArUco, KITTI evaluation |
+| Programming | Python (NumPy, SciPy), MATLAB/Simulink, C |
+| Vision and perception | OpenCV, YOLOv8, NumPy, Pandas, lidar point clouds, sensor fusion (camera + lidar), camera geometry (intrinsics, homography, ground-plane projection), ArUco, KITTI evaluation |
 | Robotics and embedded | KUKA robot frames (World, Base, Tool, Axis), LIN/PTP motion, speech interfaces, Arduino, sensors and servos |
 | CAD, CAE and PLM | CATIA V5/V6, 3DEXPERIENCE, SolidWorks, ANSYS Fluent, Siemens Teamcenter |
 | Engineering methods | DFM / DFA / DFS, GD&T (ISO/DIN), tolerance analysis, DMU packaging, competitor benchmarking (A2MAC1) |
