@@ -25,6 +25,7 @@
 - M.Sc. Mechatronics student at Hochschule Ravensburg-Weingarten (RWU), Germany
 - 1.5 years of industry experience as Design Engineer at Tata Technologies, designing production EV powertrain cooling parts for Jaguar Land Rover (Range Rover Sport, Defender)
 - Computer vision projects on KITTI (YOLOv8 detection, monocular distance) and ArUco marker AR (homography)
+- Lidar and radar projects: camera-lidar fusion on KITTI and the influence of fog on lidar and radar
 - Robotics: voice control of a KUKA KR4 R600, and Arduino builds (robotic arm, ultrasonic radar)
 - Strength: the mechanical and hardware side next to the software
 - Currently improving German from B1 to B2
@@ -71,6 +72,12 @@ manufacture, assembly and service (DFM / DFA / DFS) in CATIA V6, with clearance 
 - Bleed-out removal (mask erosion + 3D clustering): correct points 74 % → 92 %, precision 0.69 → 0.87, recall 0.90
 - Car distance from lidar: median error 0.16 m, 96 % within 10 %; confirmed on 300 further KITTI scenes
 - *Python, YOLOv8-seg, NumPy, SciPy, KITTI*
+
+### [Influence of Fog on Lidar and Radar](https://github.com/soham-kurkute/fog-sensor-evaluation)
+- Two lidars and a radar compared on 1,000 indoor frames (35 million points) recorded with and without fog
+- Beyond 10 m the Velodyne lidar lost 85 % of its points in fog, the radar only 5 %
+- Laser beams matched between recordings: at 10–15 m the Blickfeld lidar still measured 90 % of shared surfaces correctly, the Velodyne 19 %
+- *Python, NumPy, SciPy, Matplotlib*
 
 ### [Car Detection and Monocular Distance Estimation (KITTI)](https://github.com/soham-kurkute/kitti-yolo-distance)
 - YOLOv8 car detection evaluated against KITTI ground truth with IoU, precision, recall and AP
